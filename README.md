@@ -99,6 +99,3 @@ Can't decide? ZotMunch spins your list and picks a dish at random.
 | Back end | Supabase: Postgres with row-level security, Auth, Storage, Edge Functions, pg_cron |
 | APIs | Google Places API (New) and Maps JavaScript API; Google Cloud Vision and Natural Language for content checks |
 | Hosting | Vercel (every push to `main` deploys to production) |
-
-
-<p align="center"><em>Built for Anteaters, by Anteaters.</em><br><sub>UCI IN4MATX 151 course project</sub></p>
