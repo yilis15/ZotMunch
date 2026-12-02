@@ -100,37 +100,5 @@ Can't decide? ZotMunch spins your list and picks a dish at random.
 | APIs | Google Places API (New) and Maps JavaScript API; Google Cloud Vision and Natural Language for content checks |
 | Hosting | Vercel (every push to `main` deploys to production) |
 
-## Run locally
-
-```bash
-npm install
-cp .env.example .env.local   # add the Supabase URL and publishable key
-npm run dev                  # http://localhost:5173
-npm run lint
-npm run build
-```
-
-- `GOOGLE_MAPS_API_KEY` is optional. With it, Post searches restaurants on Google Maps; without it, Post searches restaurants
-  already in the database.
-- There is no local database: `npm run dev` talks to the live Supabase project, so anything you post or save there is real.
-
-## Project structure
-
-```
-src/
-  pages/        one file per screen (Discover, DishDetail, Saved, Post, Me, …)
-  components/   shared pieces (FilterSheet, ShareDialog, PickDialog, ProductTour, …)
-  lib/
-    api.js      all data access (Supabase queries and RPCs)
-    queries.js  React Query hooks and cache keys
-    lists.js    Saved lists helpers
-  styles/app.css
-public/         mascots, avatars and demo dish photos
-docs/readme/    images for this README
-```
-
-Database migrations, seed data and pgTAP tests live in a separate `supabase/` folder outside this repository.
-
----
 
 <p align="center"><em>Built for Anteaters, by Anteaters.</em><br><sub>UCI IN4MATX 151 course project</sub></p>
